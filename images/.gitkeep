@@ -1,0 +1,36 @@
+# Image Folders
+
+Place your photography images in the following folders:
+
+## Directory Structure
+
+- `hero/` - Hero images for the homepage (1920x1080px or larger)
+- `featured/` - Featured work displayed on homepage (800x600px)
+- `people/` - People photography gallery (800x600px)
+- `street/` - Street photography gallery (800x600px)
+- `weddings/` - Wedding photography gallery (800x600px)
+
+## Image Guidelines
+
+### Recommended Sizes
+- **Hero images**: 1920x1080px or larger (landscape orientation)
+- **Gallery images**: 800-1200px on the longest side
+- **Full-resolution**: 2000px on longest side for lightbox viewing
+
+### Format
+- Primary: WebP format (smaller file size, excellent quality)
+- Fallback: JPEG format (for compatibility)
+- Quality: 80-85% for web optimization
+
+### Optimization
+Use image compression tools to reduce file size:
+- ImageOptim (Mac)
+- TinyPNG (online)
+- Squoosh (online, by Google)
+
+### Naming Convention
+- Use descriptive lowercase names with hyphens
+- Examples: `hero-1.jpg`, `wedding-ceremony.jpg`, `street-night-market.jpg`
+
+## About Photo
+Place your portrait photo as `about-photo.jpg` in the root images folder for the About page.

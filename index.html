@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional photography portfolio showcasing people, street, and wedding photography">
+    <title>Photography Portfolio</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">DEAN BARAM</a>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="galleries/people.html" class="nav-link">People</a></li>
+                <li><a href="galleries/street.html" class="nav-link">Street</a></li>
+                <li><a href="galleries/weddings.html" class="nav-link">Weddings</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="icon moon-icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg class="icon sun-icon" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="images/hero/hero-1.jpg" alt="Featured photography" loading="eager">
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">JUST A MOMENT</p>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="featured-grid">
+                <div class="featured-item" data-image="images/people/IMG_2980.JPG" data-caption="People photography">
+                    <img src="images/people/IMG_2980.JPG" alt="People photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/people/IMG_2995.JPG" data-caption="People photography">
+                    <img src="images/people/IMG_2995.JPG" alt="People photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/people/people-1.jpg" data-caption="People photography">
+                    <img src="images/people/people-1.jpg" alt="People photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3176.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3176.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3180.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3180.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3181.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3181.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/people/IMG_2995.JPG" data-caption="People photography">
+                    <img src="images/people/IMG_2995.JPG" alt="People photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/people/people-1.jpg" data-caption="People photography">
+                    <img src="images/people/people-1.jpg" alt="People photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3176.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3176.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3180.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3180.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+                <div class="featured-item" data-image="images/street/IMG_3181.JPG" data-caption="Street photography">
+                    <img src="images/street/IMG_3181.JPG" alt="Street photography" loading="lazy">
+                    <div class="featured-overlay">
+                        <span class="view-icon">+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Galleries</h2>
+            <div class="categories-grid">
+                <a href="galleries/people.html" class="category-card">
+                    <h3 class="category-title">People</h3>
+                    <div class="category-image">
+                        <img src="images/people/people-1.jpg" alt="People photography">
+                    </div>
+                </a>
+                <a href="galleries/street.html" class="category-card">
+                    <h3 class="category-title">Street</h3>
+                    <div class="category-image">
+                        <img src="images/street/street-1.jpg" alt="Street photography">
+                    </div>
+                </a>
+                <a href="galleries/weddings.html" class="category-card">
+                    <h3 class="category-title">Weddings</h3>
+                    <div class="category-image">
+                        <img src="images/weddings/wedding-1.jpg" alt="Wedding photography">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Your Name Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-image">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/lightbox.js"></script>
+</body>
+</html>
