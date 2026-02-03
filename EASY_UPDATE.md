@@ -7,14 +7,31 @@ No more renaming! No more manual HTML editing! Just drop and run.
 ### Step 1: Add Your Photos
 
 Drop your photos (with ANY filename) into:
-- `images/people/` - for people photography
-- `images/street/` - for street photography  
-- `images/weddings/` - for wedding photography
+- `images/hero/` - for the main hero image at the top (first image used)
+- `images/featured/` - for homepage Featured Work section
+- `images/people/` - for people photography gallery
+- `images/street/` - for street photography gallery
+- `images/weddings/` - for wedding photography gallery
 
 **Any image format works:** `.jpg`, `.JPG`, `.jpeg`, `.png`, etc.
 
 ### Step 2: Run the Script
 
+The script will **automatically optimize** any image that needs it (over 500KB or over 2000px). Originals are backed up to `images/originals_backup/`.
+
+**Option A: Double-Click (Easiest!)**
+1. Open Finder
+2. Navigate to your PhotographyWebsite folder
+3. Double-click `Update Website.command`
+4. Done!
+
+**Option B: Terminal Shortcut**
+```bash
+cd /Users/dean.ba/Projects/PhotographyWebsite
+./update.sh
+```
+
+**Option C: Full Command**
 ```bash
 cd /Users/dean.ba/Projects/PhotographyWebsite
 python3 update_galleries.py
@@ -28,25 +45,33 @@ That's it! Your website now shows all images from those folders.
 
 The script automatically updates:
 
+✅ **Hero Image** - uses first image in `images/hero/`
+✅ **Homepage Featured Work** - shows ALL images in `images/featured/`
 ✅ **People Gallery** - shows ALL images in `images/people/`  
 ✅ **Street Gallery** - shows ALL images in `images/street/`  
-✅ **Weddings Gallery** - shows ALL images in `images/weddings/`  
-✅ **Homepage Featured** - shows 6 images (mix from all galleries)
+✅ **EVENTS Gallery** - shows ALL images in `images/weddings/`
 
-## Examples
+## Quick Tips
+
+### Fastest Workflow
+1. Drag photos from Desktop → `images/street/` folder
+2. Double-click `Update Website.command`
+3. Done in 2 seconds!
+
+### Examples
 
 ```bash
 # Add 5 new street photos
 cp ~/Desktop/street_photos/*.jpg images/street/
-python3 update_galleries.py
+./update.sh
 
 # Add wedding photos with original camera names
 cp ~/Desktop/wedding_shoot/IMG_*.JPG images/weddings/
-python3 update_galleries.py
+./update.sh
 
 # Remove a photo you don't like
 rm images/people/IMG_2980.JPG
-python3 update_galleries.py
+./update.sh
 ```
 
 ## Tips
@@ -59,10 +84,11 @@ python3 update_galleries.py
 ## Current Photo Count
 
 Last run:
+- Hero: 1 image
+- Featured: 10 photos (homepage Featured Work section)
 - People: 14 photos
 - Street: 18 photos
-- Weddings: 13 photos
-- Homepage: 6 featured photos
+- EVENTS: 13 photos
 
 ---
 

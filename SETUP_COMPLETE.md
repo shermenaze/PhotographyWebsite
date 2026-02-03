@@ -18,7 +18,7 @@ Then **refresh the page** (Cmd+Shift+R on Mac) to see your actual photos!
 - ✅ **Featured section**: 6 images showcasing your work
 - ✅ **People gallery**: 2 photos
 - ✅ **Street gallery**: 2 photos  
-- ✅ **Weddings gallery**: 1 photo
+- ✅ **EVENTS gallery**: 1 photo
 
 ### Optimization Results
 Your photos were optimized from 2-3MB each down to 150-400KB each:

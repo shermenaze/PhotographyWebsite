@@ -8,7 +8,7 @@ Your website is now displaying your 7 actual photos! Here's how to add more:
 ✅ **Featured**: 6 photos on homepage (all 7 of your photos)  
 ✅ **People Gallery**: 2 photos  
 ✅ **Street Gallery**: 2 photos  
-✅ **Weddings Gallery**: 1 photo  
+✅ **EVENTS Gallery**: 1 photo  
 
 ## Quick Method: Use the Python Script
 
@@ -55,7 +55,7 @@ python3 add_photos.py
 ### Same Process for Other Galleries
 
 - **Street**: Edit `galleries/street.html`, use `street-3.jpg`, `street-4.jpg`, etc.
-- **Weddings**: Edit `galleries/weddings.html`, use `wedding-2.jpg`, `wedding-3.jpg`, etc.
+- **EVENTS**: Edit `galleries/weddings.html`, use `wedding-2.jpg`, `wedding-3.jpg`, etc.
 
 ## Image Optimization Tips
 
@@ -110,7 +110,7 @@ To update, edit `index.html` and modify the featured-grid section.
 The three category cards on the homepage use:
 - People: `images/people/people-1.jpg`
 - Street: `images/street/street-1.jpg`
-- Weddings: `images/weddings/wedding-1.jpg`
+- EVENTS: `images/weddings/wedding-1.jpg`
 
 These are automatically the first photo in each gallery.
 

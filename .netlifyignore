@@ -1,0 +1,49 @@
+# Exclude backup folders from Netlify deployment
+# These are large and not needed for the live site
+
+images/originals_backup/
+
+# Exclude Python cache and scripts (not needed for static site)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Exclude development files
+*.log
+*.bak
+*.backup
+.DS_Store
+._*
+
+# Exclude optimization scripts (not needed on server)
+optimize_images.py
+update_galleries.py
+generate_placeholders.py
+add_photos.py
+setup_photos.py
+scripts/
+*.command
+*.sh
+
+# Exclude documentation that's not needed for deployment
+ADD_MORE_PHOTOS.md
+EASY_UPDATE.md
+QUICKSTART.md
+SETUP_COMPLETE.md
+PRE_DEPLOYMENT_CHECKLIST.md
+DEPLOYMENT_READY.md
+QUICK_DEPLOY.md
+
+# Keep only essential files for deployment:
+# - HTML files
+# - CSS files
+# - JS files
+# - Optimized images (hero, featured, people, street, events)
+# - netlify.toml
+# - robots.txt
+# - sitemap.xml

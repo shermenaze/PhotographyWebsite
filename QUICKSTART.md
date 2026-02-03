@@ -88,7 +88,7 @@ Your Website/
     ├── featured/       ← 6 featured images on homepage
     ├── people/         ← People gallery (12+ images)
     ├── street/         ← Street gallery (12+ images)
-    └── weddings/       ← Weddings gallery (12+ images)
+    └── weddings/       ← EVENTS gallery (12+ images)
 ```
 
 ## Key Features

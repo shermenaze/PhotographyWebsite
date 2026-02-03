@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 32" fill="none" aria-hidden="true">
+  <!-- db: shared stem; d bowl (ring with counter hole) + lens iris in hole; b bowl. Uniform dark gray. Transparent bg. Dark mode via CSS invert. -->
+  <g fill="#2C2C2C">
+    <!-- Shared vertical stem -->
+    <rect x="26" y="2" width="4" height="28" rx="0.5"/>
+    <!-- d: bowl as ring (counter = hole for iris) -->
+    <path fill-rule="evenodd" d="M 26 16 A 10 10 0 0 1 6 16 A 10 10 0 0 1 26 16 Z M 14 24 A 8 8 0 0 1 22 16 A 8 8 0 0 1 14 24 Z"/>
+    <!-- Lens iris: 6 curved blades in d's counter; center open -->
+    <path d="M 14 16 Q 18 12 21.5 16 A 7.5 7.5 0 0 1 17.75 9.5 Q 15 12.5 14 16 Z"/>
+    <path d="M 14 16 Q 15 12.5 17.75 9.5 A 7.5 7.5 0 0 1 10.25 9.5 Q 12 13 14 16 Z"/>
+    <path d="M 14 16 Q 12 13 10.25 9.5 A 7.5 7.5 0 0 1 6.5 16 Q 11 14 14 16 Z"/>
+    <path d="M 14 16 Q 11 14 6.5 16 A 7.5 7.5 0 0 1 10.25 22.5 Q 12 19 14 16 Z"/>
+    <path d="M 14 16 Q 12 19 10.25 22.5 A 7.5 7.5 0 0 1 17.75 22.5 Q 15 19.5 14 16 Z"/>
+    <path d="M 14 16 Q 15 19.5 17.75 22.5 A 7.5 7.5 0 0 1 21.5 16 Q 18 17 14 16 Z"/>
+    <!-- b: bowl -->
+    <circle cx="40" cy="16" r="10"/>
+  </g>
+</svg>

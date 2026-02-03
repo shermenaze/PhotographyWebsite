@@ -1,0 +1,21 @@
+# Photography Portfolio Project Rules
+
+## High-Level Goals
+- **Professional Standard:** Always use modern, best-practice HTML structures that help with SEO and make the site readable for search engines and accessibility tools.
+- **Visual Polish:** This is a photography site. Prioritize smooth animations, hover effects, and crisp image layouts.
+- **Performance:** Ensure images are set up to load only when they are about to enter the screen to keep the site fast.
+
+## Naming & Organization
+- **Structured Naming:** Use a consistent naming system for CSS classes (like `block__element--modifier`) so it’s easy to see which styles belong to which part of the page.
+- **File Discipline:** - Keep all CSS in the `/css` folder.
+  - Keep all JavaScript in the `/js` folder.
+  - Keep all photos in the `/images` folder.
+
+## Coding Preferences
+- **Layouts:** Use modern CSS tools like Flexbox and Grid for positioning elements rather than old-school floats.
+- **Interactions:** Use CSS for simple animations (like fading in or zooming) instead of JavaScript whenever possible for better battery life and smoothness.
+- **Self-Documenting:** Add brief comments to the code explaining what different sections of the layout are doing.
+
+## Photography Specifics
+- Always include "alt text" placeholders for images to describe what is in the photo.
+- Use specific HTML tags that group images with their captions together as a single unit.

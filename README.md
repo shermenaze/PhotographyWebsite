@@ -6,7 +6,7 @@ A modern, minimalist photography portfolio website featuring clean design, respo
 
 - **Clean Minimalist Design** - Focuses attention on your photography with generous whitespace and monochromatic styling
 - **Responsive Layout** - Works seamlessly on desktop, tablet, and mobile devices
-- **Image Galleries** - Three separate galleries (People, Street, Weddings) with grid layouts
+- **Image Galleries** - Three separate galleries (People, Street, EVENTS) with grid layouts
 - **Lightbox Viewer** - Full-screen image viewing with keyboard and touch navigation
 - **Featured Work Section** - Showcase your best work on the homepage
 - **Contact Page** - Professional contact information display
@@ -65,7 +65,7 @@ A modern, minimalist photography portfolio website featuring clean design, respo
    ├── featured/      (6 featured images for homepage)
    ├── people/        (12+ images for People gallery)
    ├── street/        (12+ images for Street gallery)
-   ├── weddings/      (12+ images for Weddings gallery)
+   ├── weddings/      (12+ images for EVENTS gallery)
    └── about-photo.jpg (Your portrait for About page)
    ```
 
